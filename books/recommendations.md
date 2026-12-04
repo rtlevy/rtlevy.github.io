@@ -8,6 +8,7 @@ Here are some books I recommend, along with descriptions of what I like about th
 - [Sci-fi/fantasy/speculative fiction](./recommendations/scifi.md)
 - [Modernist fiction](./recommendations/modernism.md)
 - [Meditation](./recommendations/meditation)
+- [Philosophy/psychoanalysis](./recommendations/philosophy.md)
 
 # Reading devices
 

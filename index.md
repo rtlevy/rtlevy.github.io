@@ -4,6 +4,8 @@ Hello!! My name's Rachel. I grew up and currently live in NYC, where I work as a
 
 # What you can find here
 
-- Book stuff: [recommendations](books/recommendations), organized by topic (e.g. [sci-fi](./books/recommendations/scifi.md), modernist fiction, meditation, philosophy), and a list of books in my collection. LMK if you want to borrow a physical book or would like help finding a PDF/epub!
+- Book stuff: [recommendations](books/recommendations), organized by topic (e.g. [sci-fi](./books/recommendations/scifi.md), [modernist fiction](./recommendations/modernism.md), [meditation](./recommendations/meditation.md), philosophy), and a list of books in my collection. LMK if you want to borrow a physical book or would like help finding a PDF/epub!
 - A blog, eventually
 - [blorbos](blorbos.md)
+
+This site is in progress so some of the things I say you can find here are not yet present.

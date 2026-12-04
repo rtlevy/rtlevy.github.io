@@ -6,6 +6,7 @@ Here are some books I recommend, along with descriptions of what I like about th
 # Recommendations by Category
 
 - [Sci-fi/fantasy/speculative fiction](./recommendations/scifi.md)
+- [Modernist fiction](./recommendations/modernism.md)
 - [Meditation](./recommendations/meditation)
 
 # Reading devices

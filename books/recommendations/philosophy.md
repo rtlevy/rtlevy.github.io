@@ -1,6 +1,8 @@
 ---
 title: Philosophy/Psychoanalysis Book Recommendations
 ---
+# Philosophy/Psychoanalysis Recommendations
+
 Gilles Deleuze and Félix Guattari, *A Thousand Plateaus: Capitalism and Schizophrenia*, 1980.
 
 Todd May, *Gilles Deleuze: An Introduction*, 2005.

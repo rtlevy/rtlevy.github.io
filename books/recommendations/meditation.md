@@ -1,7 +1,9 @@
 ---
-title: Meditation Resource Recommendations
+title: Meditation Resources
 ---
-# Books
+# Meditation Resources
+
+## Books
 
 Rob Burbea, *Seeing That Frees: Meditations on Emptiness and Dependent Arising*, 2014.
 
@@ -12,17 +14,17 @@ Mahāsī Sayādaw, *Practical Insight Meditation*, 1971.
 Ken McLeod, *Wake Up to Your Life: Discovering the Buddhist Path of Attention*, 2001.
 
 Thích Nhất Hạnh, *Cracking the Walnut: Understanding the Dialectics of Nagarjuna*, 2023.
-# Historical Buddhist texts
+## Historical Buddhist texts
 
-## *Diamond Sutra* (translation with text and audio versions at https://diamond-sutra.com).
+### *Diamond Sutra* (translation with text and audio versions at https://diamond-sutra.com).
 
 dialectics…
 
-> *“All living beings, whether born from eggs, from the womb, from moisture, or spontaneously; whether they have form or do not have form; whether they are aware or unaware, whether they are not aware or not unaware, all living beings will eventually be led by me to the final Nirvana, the final ending of the cycle of birth and death. And when this unfathomable, infinite number of living beings have all been liberated, in truth not even a single being has actually been liberated.”*
+> “All living beings, whether born from eggs, from the womb, from moisture, or spontaneously; whether they have form or do not have form; whether they are aware or unaware, whether they are not aware or not unaware, all living beings will eventually be led by me to the final Nirvana, the final ending of the cycle of birth and death. And when this unfathomable, infinite number of living beings have all been liberated, in truth not even a single being has actually been liberated.”
 > 
-> *“Why Subhuti? Because if a disciple still clings to the arbitrary illusions of form or phenomena such as an ego, a personality, a self, a separate person, or a universal self existing eternally, then that person is not an authentic disciple.”*
+> “Why Subhuti? Because if a disciple still clings to the arbitrary illusions of form or phenomena such as an ego, a personality, a self, a separate person, or a universal self existing eternally, then that person is not an authentic disciple.”
 
-## *Sāmaññaphala Sutta* (DN 2), translated by Ṭhānissaro Bhikku: https://www.dhammatalks.org/suttas/DN/DN02.html.
+### *Sāmaññaphala Sutta* (DN 2), translated by Ṭhānissaro Bhikku: https://www.dhammatalks.org/suttas/DN/DN02.html.
 
 Includes canonical descriptions and vivid similes for the [four jhānas](https://en.wikipedia.org/wiki/Dhyana_in_Buddhism) (states of meditative absorption).
 
@@ -34,7 +36,7 @@ Includes canonical descriptions and vivid similes for the [four jhānas](https:/
 > 
 > “And then, with the abandoning of pleasure & pain—as with the earlier disappearance of elation & distress—he enters and remains in the fourth jhāna: purity of equanimity & mindfulness, neither pleasure nor pain. He sits, permeating the body with a pure, bright awareness. Just as if a man were sitting covered from head to foot with a white cloth so that there would be no part of his body to which the white cloth did not extend; even so, the monk sits, permeating the body with a pure, bright awareness. There is nothing of his entire body unpervaded by pure, bright awareness. This, too, great king, is a fruit of the contemplative life, visible here & now, more excellent than the previous ones and more sublime.
 
-## *Satipaṭṭhāna Sutta* (MN 10), translated by Ṭhānissaro Bhikku: https://www.dhammatalks.org/suttas/MN/MN10.html
+### *Satipaṭṭhāna Sutta* (MN 10), translated by Ṭhānissaro Bhikku: https://www.dhammatalks.org/suttas/MN/MN10.html
 
 Describes how to establish mindfulness using four objects of concentration: the body (including the breath), the valence (*[vedanā](https://en.wikipedia.org/wiki/Vedanā)*) of bodily feelings (pleasurable/painful/neutral), the mental state (absence/presence of passion, aversion, delusion, constriction, distraction, concentration, etc), and mental objects (the [five hindrances](https://en.wikipedia.org/wiki/Five_hindrances), [five aggregates](https://en.wikipedia.org/wiki/Skandha), [senses](https://en.wikipedia.org/wiki/Āyatana), [seven factors for awakening](https://en.wikipedia.org/wiki/Seven_Factors_of_Awakening), and [four noble truths](https://en.wikipedia.org/wiki/Four_Noble_Truths)).
 

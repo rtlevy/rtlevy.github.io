@@ -1,3 +1,5 @@
+# Blorbos from my shows
+
 Despite first encountering the term "blorbo" around 2021 I only learned the meaning in late 2026. At any given time my blorbo is a biblical-angel-like composite of (alphabetical):
 
 - [Carlyle Foster](https://en.wikipedia.org/wiki/Terra_Ignota)

@@ -7,13 +7,18 @@ title: Meditation Resources
 
 Rob Burbea, *Seeing That Frees: Meditations on Emptiness and Dependent Arising*, 2014.
 
-Lippman, Mark, *Meditation from Cold Start to Complete Mastery: a Manual of Global Wayfinding Meditation*, 2023-present. Access online at https://meditationbook.page.
+Lippman, Mark, *Meditation from Cold Start to Complete Mastery: a Manual of Global Wayfinding Meditation*, 2023-present. Access online at <https://meditationbook.page>.
 
 Mahāsī Sayādaw, *Practical Insight Meditation*, 1971.
 
 Ken McLeod, *Wake Up to Your Life: Discovering the Buddhist Path of Attention*, 2001.
 
 Thích Nhất Hạnh, *Cracking the Walnut: Understanding the Dialectics of Nagarjuna*, 2023.
+
+## Talks
+
+- Rob Burbea's *[Practising the Jhānas](https://hermesamara.org/resources/all/retreat/Practising%20the%20Jhānas)* retreat talks (2019).
+- Thanissaro Bhikku's [short evening talks](https://www.dhammatalks.org/audio/evening/) (2000-present). 
 ## Historical Buddhist texts
 
 ### *Diamond Sutra* (translation with text and audio versions at https://diamond-sutra.com).
